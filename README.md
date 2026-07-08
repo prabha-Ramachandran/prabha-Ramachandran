@@ -1,85 +1,43 @@
-🕷️ Hey, I'm Prabha!
+<h1 align="center">💜 Hey, I'm Prabha 💜</h1>
 
-🎓 BCA Analytics Student at Kristu Jayanti University
-
-💻 Aspiring Full Stack Developer
-
-🚀 Currently Building: Election Sahayak
-
-🌱 Learning Python, Data Structures & Algorithms
-
-🧩 Solving LeetCode problems to improve my problem-solving skills
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=A855F7&center=true&vCenter=true&width=500&lines=BCA+Analytics+Student;Aspiring+Full+Stack+Developer;Learning+Python+and+DSA;Building+Election+Sahayak" />
+</p>
 
 ---
 
-## 🕸️ About Me
+## 🌙 About Me
 
-- Passionate about technology and web development
-- Interested in Full Stack Development
-- Love building projects that solve real-world problems
-- Active participant in hackathons and coding challenges
+💜 BCA Analytics Student at Kristu Jayanthi University
 
----
+💜 Aspiring Full Stack Developer
 
-## 💻 Tech Stack
+💜 Currently Building: Election Sahayak
 
-- Python
-- HTML
-- CSS
-- JavaScript
-- React
-- Node.js
-- MongoDB
-- Git & GitHub
+💜 Learning Python, DSA & Web Development
+
+💜 Solving LeetCode Problems
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
-### 🗳️ Election Sahayak
-A civic-tech platform that helps citizens understand elections, voter registration, polling booths, election FAQs, and AI-powered assistance.
+✨ Election Sahayak
 
-### 🎉 Birthday Tracker
-A web application to manage and track birthdays efficiently.
+✨ Shawarma King Orders
 
-
-### 🌯 Shawarma King Orders
-A food ordering and management system built using TypeScript.
+✨ Birthday Tracker
 
 ---
 
-## 🎯 Current Goals
+## 📊 GitHub Stats
 
-- Master Python Programming
-- Improve DSA skills
-- Solve LeetCode problems consistently
-- Build impactful projects
-- Become a Full Stack Developer
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prabha-Ramachandran&show_icons=true&theme=midnight-purple)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prabha-Ramachandran&layout=compact&theme=midnight-purple)
 
 ---
 
-## 📈 2026 Focus
-
-✔ Python
-
-✔ DSA
-
-✔ LeetCode
-
-✔ React
-
-✔ Node.js
-
-✔ MongoDB
-
-✔ Open Source
-
----
-
-## 📫 Connect With Me
-
-GitHub: github.com/prabha-Ramachandran
-
----
-
-⭐ Thanks for visiting my profile!
+<p align="center">
+💜 Thanks for visiting my profile 💜
+</p>
